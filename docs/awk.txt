@@ -1,0 +1,19 @@
+[src] https://www.youtube.com/watch?v=oPEnvuj9QrI
+
+
+BASICS:
+
+what awk:
+awk is a filtering tool which in it self has more like a scripting lang but here is the basics
+how to use it day to day
+
+how awk works
+to create filters std.input> change some way > std.output
+by default awk sees space has delimiters 
+
+awk 'cmd'
+awk '{print $1}' file.txt >> prints first field
+awk '{print $1,$3}' file.txt >> prints first,third field
+
+
+-F ':' changing the demiliter

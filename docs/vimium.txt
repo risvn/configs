@@ -1,0 +1,8 @@
+[src] https://www.youtube.com/watch?v=InTlPDhXSg8
+
+t>new tab
+x>close current tab
+gi >focus input
+f>element tacked with letter
+K> go one tab right
+
